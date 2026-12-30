@@ -1,0 +1,6 @@
+{
+  "name": "OptimaLab — Büyük Ölçekli Optimizasyon Laboratuvarı",
+  "description": "Endüstri Mühendisliği için Sütun Üretimi, Benders Ayrıştırması, Lagrange Gevşetmesi, Dantzig-Wolfe ve Simpleks konularını adım adım interaktif simülasyonlar ve grafiklerle öğreten optimizasyon uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
